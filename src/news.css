@@ -249,3 +249,11 @@
 .news-comments .outgoing > p { background: var(--zj-gold); color: var(--zj-ink-on-gold); }
 .temporary-discussion form button { display: flex; align-items: center; gap: 6px; margin-left: auto; background: var(--zj-gold); color: var(--zj-ink-on-gold); border-color: var(--zj-gold); font-weight: 600; }
 .agent-tool-trigger { color: var(--zj-gold) !important; }
+
+/* Native drag regions ignore visual z-order. Explicitly exclude modal hit areas. */
+.news-overlay,.news-overlay *{-webkit-app-region:no-drag}
+.news-detail>header{top:0;margin-top:0;min-height:44px;gap:12px}
+.news-detail>header>small{flex:1;min-width:0}
+.news-detail>header>button{width:36px;height:36px;min-width:36px;padding:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;position:relative;z-index:4;pointer-events:auto}
+.news-detail>header>button svg{pointer-events:none}
+.news-view-tabs{top:64px}

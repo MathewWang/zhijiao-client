@@ -830,3 +830,12 @@
 @media (max-width: 740px) {
   .friend-inspector { display: none; }
 }
+
+/* Keep native dragging in one predictable horizontal strip, away from controls. */
+.workbench-shell:has(.workbench-titlebar){position:relative;padding-top:42px;box-sizing:border-box}
+.workbench-titlebar{position:absolute;inset:0 0 auto;height:42px;z-index:120;display:flex;align-items:center;justify-content:center;background:var(--zj-bg-rail);border-bottom:1px solid var(--zj-divider);-webkit-app-region:drag;user-select:none}
+.workbench-titlebar span{pointer-events:none;color:var(--zj-ink-muted);font-size:11px;letter-spacing:.12em}
+.workbench-shell .workbench-rail,.workbench-shell .list-header,.workbench-shell .friend-chat-heading,.workbench-shell .inspector-header,.workbench-shell .unified-agent-pane .lite-heading{-webkit-app-region:no-drag}
+.workbench-shell:has(.workbench-titlebar) .rail-drag-spacer{height:12px}
+.workbench-shell:has(.workbench-titlebar) .news-overlay,.workbench-shell:has(.workbench-titlebar) .play-dialog-backdrop{top:42px}
+.workbench-shell button,.workbench-shell input,.workbench-shell textarea,.workbench-shell select{-webkit-app-region:no-drag}

@@ -311,6 +311,7 @@ export function FriendChat(){
 
  return <ChatTimelineContext.Provider value={true}>
   <div className="friend-chat-window workbench-shell">
+   {desktop&&<div className="workbench-titlebar" aria-label="拖动聊天窗口" title="按住此处拖动窗口"><span>信使</span></div>}
    {/* 1. Far-Left Icon Rail */}
    <nav className="workbench-rail" aria-label="主导航">
     <div className="rail-drag-spacer" aria-hidden="true"/>
